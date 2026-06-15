@@ -1,0 +1,6 @@
+age,medical_specialty,recommended_treatment,icd_code
+23,Allergy and Immunology,"Try Zyrtec instead of Allegra, Samples of Nasonex two sprays in each nostril for three weeks",J30.9
+41,Orthopedic Surgery,Operative fixation,Z98.4
+30,Bariatric Surgery,Laparoscopic antecolic antegastric Roux-en-Y gastric bypass with EEA anastomosis,Z98.89
+50,Thoracic Surgery,"Neck exploration; tracheostomy; urgent flexible bronchoscopy; removal of foreign body, tracheal metallic stent material; dilation distal trachea; placement of #8 Shiley single cannula tracheostomy tube.",0BH60JZ
+66,urology,"self-catheterization, 6 months of Flomax and Proscar",N39.3

@@ -1,0 +1,6 @@
+age,medical_specialty,recommended_treatment,icd_code
+23,Allergist,"Zyrtec instead of Allegra, Nasonex two sprays in each nostril",R05
+41,Orthopedics,Operative fixation of the Achilles tendon,S86.001A
+30,Bariatric Surgery,Laparoscopic antecolic antegastric Roux-en-Y gastric bypass with EEA anastomosis,T81.89XA
+50,Laryngology and Thoracic Surgery,"Neck exploration; tracheostomy; urgent flexible bronchoscopy via tracheostomy site; removal of foreign body, tracheal metallic stent material; dilation distal trachea; placement of #8 Shiley single cannula tracheostomy tube.",0C9B8ZZ
+66,Urology,Flomax and Proscar prescription,N40.1
